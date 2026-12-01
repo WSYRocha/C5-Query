@@ -1,3 +1,5 @@
+Chamado 800710
+
 SELECT /*+ ORDERED */ DISTINCT 
 a.nroempresa AS EMPRESA, 
 A.seqproduto AS PLU, 
